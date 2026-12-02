@@ -10,9 +10,9 @@
 #https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
 https://rplus.inisemar.my.id/rcti.m3u8
 
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
+#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/HwXQJXW.png?v=1.0.0.1" group-title="🇮🇩 Nasional" group-logo="https://warningfm.github.io/v3/img/ePGe3Yp.png" ch-number="2" tvg-id="SCTV.my.id" tvg-name="SCTV", SCTV HD
 https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 
