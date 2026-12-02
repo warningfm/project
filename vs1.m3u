@@ -1313,11 +1313,21 @@ http://stream.radiojar.com/4ywdgup3bnzuv
 ########################################################              RCTI +             ########################################################
 
 # === RCTI+ SECTION ===
-# Updated: 2026-12-02 14:46:43
+# Updated: 2026-12-02 23:41:14
+
+#EXTINF:-1 tvg-id="RCTI" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",RCTI
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796265673-9320691050c564a6fffc0fae0927a890-0-784a03b5c8eb43d7a87bcd799c82b4bd
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796258802~hmac=d7e30087c95075781b8f2d78263100e85298649fb3f52b9c5f186546932b40a7
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796290873~hmac=7c9268b188cf56ceccc1b74be5ed513c33b61c03bc32294d629b93b3e8e1a205
+
+#EXTINF:-1 tvg-id="iNews" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",iNews
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796265674-baa2ca378c7a34ea97d3a927479d79a3-0-7e6a2a059019712ea07de5ef9ea5b813
 
 # === END RCTI+ SECTION ===
