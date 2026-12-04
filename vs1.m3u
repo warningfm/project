@@ -1224,7 +1224,11 @@ https://i.mjh.nz/.r/sky-fast6.m3u8
 ########################################################         Olahraga        ########################################################
 ########################################################    Saluran | Olahraga   ########################################################
 
-
+#EXTVLCOPT:http-origin=https://www.rctiplus.com/
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+/11.3.7 (Linux; Android 14) ExoPlayerLib/2.19.1
+#EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/WB2ot4t.png?v=1.0.0.1" group-title="VISION" group-logo="https://warningfm.github.io/v3/img/vOExED2.png?v=1.1.1.1" ch-number="19" tvg-id="MentariTV.id" tvg-name="Mentari TV", Mentari TV
+https://dsgtq5sngxkde.cloudfront.net/mentaritv/index.m3u8
 
 ########################################################          Dens TV         ########################################################
 
