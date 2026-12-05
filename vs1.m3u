@@ -62,7 +62,7 @@ https://gist.githubusercontent.com/warningfm/a88760c3b6d8eee4db23461bf2b4dbe7/ra
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+/11.3.7 (Linux; Android 14) ExoPlayerLib/2.19.1
 #EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/CTqyhF2.png?v=1.0.0.1" group-title="🇮🇩 Nasional" group-logo="https://warningfm.github.io/v3/img/7WOjiYd.png" ch-number="10" tvg-id="tvOne.my.id" tvg-name="TVOne", TVOne HD
-https://dsgtq5sngxkde.cloudfront.net/tvone/index.m3u8
+https://cdn.nng.cloudns.us/live/m3u8/id/0976f879a0c4546.m3u8
 
 #EXTVLCOPT:http-origin=https://www.rctiplus.com/
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
