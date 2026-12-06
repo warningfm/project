@@ -1322,26 +1322,26 @@ http://stream.radiojar.com/4ywdgup3bnzuv
 ########################################################              RCTI +             ########################################################
 
 # === RCTI+ SECTION ===
-# Updated: 2026-12-05 15:01:53
+# Updated: 2026-12-05 23:42:43
 
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",RCTI
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796493712-b951244b52a07f6e0fd6530ee114d6b7-0-b39ebf19f81b0ebe76d9af8094c368cf
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796524962-84da2e00fdcb6bd5fabe3491a6986d54-0-4878e752b62ae80d88e30cf9f387b5ad
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796518912~hmac=3d010d21bcf4c1552676756f5e6f9d6a1e3ea1994c0c5602e1a61dcf6019352d
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796550162~hmac=ea983e9e89c0316272327719eb7d08797cb2025ad17ef80430694736cbfe25a8
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/kkQGC04.png?v=1.1.1.1",GTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796493713-cb21340040002a8120f8c43f09722690-0-d09d390e0656830f570e683f1a85e469
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796524962-4382184dfb5a44040c1ba82e3cb727d0-0-2e88dcb2f884278213c6e3721e0442f3
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",iNews
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796493713-a1eaec49ea85147d6a9e65cbb4050df0-0-de61f6fd1bf5c663c1eb446e87e0bdba
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796524962-f83278fb533bfe3dba3f2bff474677e0-0-bab871c078c42424b7487b33d6ab7a73
 
 # === END RCTI+ SECTION ===
