@@ -1325,26 +1325,21 @@ http://stream.radiojar.com/4ywdgup3bnzuv
 ########################################################              RCTI +             ########################################################
 
 # === RCTI+ SECTION ===
-# Updated: 2026-12-07 05:42:52
-
-#EXTINF:-1 tvg-id="RCTI" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",RCTI
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=android-R+
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796632971-43435620395d8eb32467da8f25a2f998-0-8a83d2577defb285358e7c075e124541
+# Updated: 2026-12-07 18:08:09
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796658171~hmac=6fc1aef268bb45e17af5986cdb20c0cacb1ff0522cceaaa244d0969138239bd3
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796702888~hmac=2ffe53cd54ef948ed12cd249d3f6610c80ac501479829e843c75497bf8d7d783
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/kkQGC04.png?v=1.1.1.1",GTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796632972-27b1e35e2d99f004499e68afe27b4f7f-0-0732b14de84cbefa4758813d194baeff
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796677688-403aa51849cb972b6865237b95bbc969-0-2a0bc9e6550af512de20e24203dfa73e
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",iNews
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796632972-898f3365cc797c331352226797358584-0-f0f57018ade248e80c64372942fcdac9
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796677689-bfc28c2f12ff8b145d04308d9fc72cbc-0-f23c61420ef13c690eb2ff755e3e4692
 
 # === END RCTI+ SECTION ===
