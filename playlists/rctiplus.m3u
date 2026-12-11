@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated: 2026-12-10 02:07:41
+# Generated: 2026-12-10 21:47:45
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1796904460-70eccb549efc1b398c3ee0b808bba60e-0-864799f6d7234ce939c2a725dd6f575f
+https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1796975264-e034839e30bd1a299f6bd0c04cbc0ca0-0-2cc269b393a11b37c8dfb6f0201f37c2
