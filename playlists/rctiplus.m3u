@@ -1,17 +1,12 @@
 #EXTM3U
-# Generated: 2026-12-18 17:15:23
-
-#EXTINF:-1 tvg-id="RCTI" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",RCTI
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797650122~hmac=4733a1e1e36b868eac6f1e982540f64fefd1710739e85827bb3bc34242657f7f
+# Generated: 2026-12-18 21:29:53
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797650122~hmac=d9cb348a81b0a7dd827071acada9d61e2411078d2cd5b1c4d5494b820442e861
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797665393~hmac=7a92cfc9b0d49eb9137e1e1481c3b289caa28b42d42611fd62c8f10cda08068f
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",iNews
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797650123~hmac=e0fe00f434550d97ae17138345e937fa9abfbed275d9d25cb6800a0ceaa0094a
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797665393~hmac=e9501c4c27c659c00c812d4be3b4f25f82770eeebe53d581495d6d7c7849af39
