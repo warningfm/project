@@ -1333,26 +1333,26 @@ http://stream.radiojar.com/4ywdgup3bnzuv
 ########################################################              RCTI +             ########################################################
 
 # === RCTI+ SECTION ===
-# Updated: 2026-12-26 12:15:57
+# Updated: 2026-12-26 21:17:06
 
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/5aGd5Nc.png?v=1.1.1.1",RCTI
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798323356~hmac=6dc1e9c94ee8d3a912dde9e5fbd3f52d31a631c08e76af9afafba42886851583
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798355825~hmac=f33ff57ca4bf0c745ca8e7311d895613e55849c2ab8ccff1a51fc2234e19f7cb
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/cAvYUMa.png?v=1.1.1.1",MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798323356~hmac=af23eac4946221217c3f4fbad3ff0a3808e660fb83cc9b751e14c159d2a46e72
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798355825~hmac=4a10b321c9a4bcb82c0c8da2ab6c652ea2f55ec8a7ec339b698cc5205382936b
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/kkQGC04.png?v=1.1.1.1",GTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798323356~hmac=8ca35d30e367adbfc7c8957505d3169c2024c3dd9574773c7f5a5b33b55fb061
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798355825~hmac=f68687c3b103aeca9472cd83f527022637d3173db20a0dbc6c792823b44d54e6
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTI+" tvg-logo="https://warningfm.github.io/v3/img/M7OFrvF.png?v=1.0.0.1",iNews
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798323357~hmac=c6d688b0e3c57d57e1abb3da5b67f2ce325f5afd6c6170235b02e72d244adedc
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798355825~hmac=540f8dd58f65660fd89fe8ee29c6057a037007040dfb3120658e1ca3ef83ac2d
 
 # === END RCTI+ SECTION ===
