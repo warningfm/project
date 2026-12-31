@@ -1284,7 +1284,7 @@ http://live.bintangtenggarafm.com:4070/rbtfm
 http://a7.alhastream.com:5423/radio?type=https&amp;nocache=377274
 
 #EXTINF:-1 tvg-logo="https://cdn4.mbahnunungonline.net/img/nn-Cover.png?v=1.0.0.1" group-title="📻 Radio", mbah nunung online
-http://scure.streaming.id:8000/mbahnunungonline
+https://secure.streaming.id/mbahnunungonline
 #https://stream.zeno.fm/duauceloe8bvv
 
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/35cgxzahyytq.jpeg?v=1.0.0.1" group-title="📻 Radio", Radio Suara Soneta
